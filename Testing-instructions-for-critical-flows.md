@@ -2,7 +2,7 @@
 
 **Test steps:**
 
-1. Install the Debug bar Elasticpress plugin from the WordPress repository.
+1. Install the Debug bar elasticpress [Plugin](https://wordpress.org/plugins/debug-bar-elasticpress/) from the WordPress repository.
 2. Activate the plugin.
 3. Verify that there are no activation errors or conflicts with other plugins.
 
